@@ -1,6 +1,9 @@
 # CUSTOM
 .idea/*
 *.url
+*.txt
+!DayX/input.txt
+!DayX/input_sample.txt
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
